@@ -1,0 +1,112 @@
+{
+  "users": [
+    {
+      "id": "usr_1781476678471_neshc",
+      "name": "samiuddin",
+      "email": "ww@gmail.com",
+      "passwordHash": "sami1234",
+      "isVerified": true,
+      "verificationToken": "vtok_1781476678471_26eaw"
+    },
+    {
+      "id": "usr_g_1781541674922",
+      "name": "Samiuddin Ahmed",
+      "email": "samiuddin2k5@gmail.com",
+      "passwordHash": "oauth_generated",
+      "isVerified": true
+    },
+    {
+      "id": "usr_1781547241277_r3c21",
+      "name": "samiuddin",
+      "email": "dd@gmail.com",
+      "passwordHash": "sami1234",
+      "isVerified": true,
+      "verificationToken": "vtok_1781547241277_dd43a"
+    },
+    {
+      "id": "usr_1781768804995_2eggn",
+      "name": "Khalid",
+      "email": "mkhalidh61@gmail.com",
+      "passwordHash": "Admin123#",
+      "isVerified": true,
+      "verificationToken": "vtok_1781768804995_iuywj"
+    },
+    {
+      "id": "usr_1781772732909_nhhmg",
+      "name": "sami",
+      "email": "s@gmail.com",
+      "passwordHash": "s12345",
+      "isVerified": true,
+      "verificationToken": "vtok_1781772732906_f8h8q"
+    },
+    {
+      "id": "usr_1781772783738_7cqi3",
+      "name": "priha bhatti",
+      "email": "priha@gmail.com",
+      "passwordHash": "riha123",
+      "isVerified": true,
+      "verificationToken": "vtok_1781772783738_8vei9"
+    },
+    {
+      "id": "usr_1781772841726_shu6o",
+      "name": "priha",
+      "email": "prihabhati@gmail.com",
+      "passwordHash": "p12345",
+      "isVerified": true,
+      "verificationToken": "vtok_1781772841726_1s69t"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CASE_1781773163114",
+      "patient": {
+        "name": "Patient (Urgent Emergency Solo)",
+        "age": 28,
+        "bloodGroup": "O+",
+        "emergencyType": "Critical Hyper-Urgent SOS 🚨",
+        "contactNumber": "Immediate Response Bypass",
+        "additionalNotes": "Direct instant dispatcher activation. Bypass intake files form standard checks."
+      },
+      "status": "ADMITTED",
+      "currentLocation": {
+        "lat": 200,
+        "lng": 220,
+        "address": "Nazimabad Block 3, near Abbasi Shaheed Hospital, Karachi"
+      },
+      "ambulance": {
+        "id": "amb_cand_0_1781772995944",
+        "plateNumber": "MUL-256-ER",
+        "driverName": "Usman",
+        "driverPhone": "+92 324 3530108",
+        "rating": 4.8,
+        "etaMinutes": 2,
+        "currentSpeedKph": 98,
+        "latitude": 70,
+        "longitude": 60
+      },
+      "hospital": {
+        "id": "hosp_metro",
+        "name": "🏥 Abbasi Shaheed Hospital (Nazimabad No. 3)",
+        "distanceKm": 2.1,
+        "availableBeds": 27,
+        "availableIcuBeds": 4,
+        "assignedRoom": "ER Trauma Ward - Bed 9",
+        "onDutyDoctor": "Dr. Muhammad Irfan",
+        "rating": 4.8,
+        "latitude": 220,
+        "longitude": 80,
+        "imageUrl": "/src/assets/images/abbasi_real_photo_1780151722802.png"
+      },
+      "createdAt": "18/06/2026, 13:59:23",
+      "invoiceDetails": {
+        "invoiceId": "INV-581951",
+        "totalAmount": 6050,
+        "baseFare": 5000,
+        "distanceFare": 1050,
+        "transactionId": "TXN-21150602",
+        "timestamp": "18/06/2026, 13:58:49"
+      }
+    }
+  ],
+  "config": {}
+}
